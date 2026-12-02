@@ -201,7 +201,7 @@
       genericName = "Web Browser";
       comment = "Launch Zen Twilight with ${name} profile";
       exec = "zen-twilight -P \"${name}\" %U";
-      icon = "zen-beta";
+      icon = "zen-browser";
       terminal = false;
       type = "Application";
       categories = ["Network" "WebBrowser"];
