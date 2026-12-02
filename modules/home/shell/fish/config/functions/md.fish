@@ -1,4 +1,4 @@
-function mk --description "make and enter a directory"
+function md --description "make and enter a directory"
     if not set -q argv[1]
         echo "No directory provided!"
         return 1
