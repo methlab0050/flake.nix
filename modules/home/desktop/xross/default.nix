@@ -1,25 +1,9 @@
 {
   pkgs,
-  lib,
   inputs,
   system,
   ...
-}: let
-  # Desktop entries, by their exact .desktop file names
-  browser = "zen-twilight.desktop";
-  files = "org.gnome.Nautilus.desktop";
-  pdf = "org.pwmt.zathura.desktop";
-  markdown = "marktext.desktop";
-  text = "codium.desktop";
-  # GNOME apps
-  images = "org.gnome.Loupe.desktop";
-  video = "org.gnome.Showtime.desktop";
-  audio = "org.gnome.Decibels.desktop";
-  archives = "org.gnome.FileRoller.desktop";
-
-  # Map every mime type in `mimes` to `app`
-  assoc = app: mimes: lib.genAttrs mimes (_: app);
-in {
+}: {
   home.packages = with pkgs; [
     swaybg
     adwaita-icon-theme
@@ -64,77 +48,7 @@ in {
     };
   };
 
-  # Plain values override the zen module's mkDefault associations
-  xdg.mimeApps = {
-    enable = true;
-    defaultApplications = lib.mergeAttrsList [
-      (assoc browser [
-        "text/html"
-        "application/xhtml+xml"
-        "x-scheme-handler/http"
-        "x-scheme-handler/https"
-        "x-scheme-handler/about"
-        "x-scheme-handler/unknown"
-      ])
-      (assoc files ["inode/directory"])
-      (assoc pdf ["application/pdf"])
-      (assoc markdown ["text/markdown" "text/x-markdown"])
-      (assoc images [
-        "image/png"
-        "image/jpeg"
-        "image/gif"
-        "image/webp"
-        "image/bmp"
-        "image/tiff"
-        "image/svg+xml"
-        "image/avif"
-        "image/heif"
-        "image/jxl"
-      ])
-      (assoc video [
-        "video/mp4"
-        "video/x-matroska"
-        "video/webm"
-        "video/quicktime"
-        "video/x-msvideo"
-        "video/mpeg"
-        "video/ogg"
-      ])
-      (assoc audio [
-        "audio/mpeg"
-        "audio/flac"
-        "audio/ogg"
-        "audio/opus"
-        "audio/wav"
-        "audio/x-wav"
-        "audio/mp4"
-        "audio/aac"
-        "audio/webm"
-      ])
-      (assoc text [
-        "text/plain"
-        "application/json"
-        "application/toml"
-        "application/yaml"
-      ])
-      (assoc archives [
-        "application/zip"
-        "application/x-tar"
-        "application/gzip"
-        "application/x-compressed-tar"
-        "application/x-xz-compressed-tar"
-        "application/x-bzip2-compressed-tar"
-        "application/x-zstd-compressed-tar"
-        "application/zstd"
-        "application/x-7z-compressed"
-        "application/vnd.rar"
-        "application/x-rar"
-      ])
-    ];
-  };
-
-  home.file.".config/sherlock/config.toml".text = ''
-    [units]
-    currency = "cad"
-  '';
+  # Default apps for the xross session only (XDG_CURRENT_DESKTOP=xross);
+  # types not listed here fall back to ~/.config/mimeapps.list
+  home.file.".config/xross-mimeapps.list".source = ./xross-mimeapps.list;
 }

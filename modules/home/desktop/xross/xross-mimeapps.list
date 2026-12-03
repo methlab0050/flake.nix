@@ -1,0 +1,69 @@
+[Default Applications]
+# Browser
+text/html=zen-twilight.desktop
+application/xhtml+xml=zen-twilight.desktop
+x-scheme-handler/http=zen-twilight.desktop
+x-scheme-handler/https=zen-twilight.desktop
+x-scheme-handler/about=zen-twilight.desktop
+x-scheme-handler/unknown=zen-twilight.desktop
+
+# Files
+inode/directory=org.gnome.Nautilus.desktop
+
+# PDF
+application/pdf=org.pwmt.zathura.desktop
+
+# Markdown
+text/markdown=marktext.desktop
+text/x-markdown=marktext.desktop
+
+# Images
+image/png=org.gnome.Loupe.desktop
+image/jpeg=org.gnome.Loupe.desktop
+image/gif=org.gnome.Loupe.desktop
+image/webp=org.gnome.Loupe.desktop
+image/bmp=org.gnome.Loupe.desktop
+image/tiff=org.gnome.Loupe.desktop
+image/svg+xml=org.gnome.Loupe.desktop
+image/avif=org.gnome.Loupe.desktop
+image/heif=org.gnome.Loupe.desktop
+image/jxl=org.gnome.Loupe.desktop
+
+# Video
+video/mp4=org.gnome.Showtime.desktop
+video/x-matroska=org.gnome.Showtime.desktop
+video/webm=org.gnome.Showtime.desktop
+video/quicktime=org.gnome.Showtime.desktop
+video/x-msvideo=org.gnome.Showtime.desktop
+video/mpeg=org.gnome.Showtime.desktop
+video/ogg=org.gnome.Showtime.desktop
+
+# Audio
+audio/mpeg=org.gnome.Decibels.desktop
+audio/flac=org.gnome.Decibels.desktop
+audio/ogg=org.gnome.Decibels.desktop
+audio/opus=org.gnome.Decibels.desktop
+audio/wav=org.gnome.Decibels.desktop
+audio/x-wav=org.gnome.Decibels.desktop
+audio/mp4=org.gnome.Decibels.desktop
+audio/aac=org.gnome.Decibels.desktop
+audio/webm=org.gnome.Decibels.desktop
+
+# Text
+text/plain=codium.desktop
+application/json=codium.desktop
+application/toml=codium.desktop
+application/yaml=codium.desktop
+
+# Archives
+application/zip=org.gnome.FileRoller.desktop
+application/x-tar=org.gnome.FileRoller.desktop
+application/gzip=org.gnome.FileRoller.desktop
+application/x-compressed-tar=org.gnome.FileRoller.desktop
+application/x-xz-compressed-tar=org.gnome.FileRoller.desktop
+application/x-bzip2-compressed-tar=org.gnome.FileRoller.desktop
+application/x-zstd-compressed-tar=org.gnome.FileRoller.desktop
+application/zstd=org.gnome.FileRoller.desktop
+application/x-7z-compressed=org.gnome.FileRoller.desktop
+application/vnd.rar=org.gnome.FileRoller.desktop
+application/x-rar=org.gnome.FileRoller.desktop
