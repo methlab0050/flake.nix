@@ -23,6 +23,7 @@ in {
   home.packages = with pkgs; [
     swaybg
     adwaita-icon-theme
+    adwaita-fonts
     swayidle
     sherlock-launcher
     inputs.quickshell.packages.${system}.default
@@ -54,10 +55,13 @@ in {
     };
   };
 
-  # Secret Service + PKCS#11. SSH is left to gcr-ssh-agent.
-  services.gnome-keyring = {
+  # Default fonts, matching GNOME's (Adwaita has no serif, so that stays DejaVu)
+  fonts.fontconfig = {
     enable = true;
-    components = ["secrets" "pkcs11"];
+    defaultFonts = {
+      sansSerif = ["Adwaita Sans"];
+      monospace = ["Adwaita Mono"];
+    };
   };
 
   # Plain values override the zen module's mkDefault associations
@@ -129,8 +133,6 @@ in {
     ];
   };
 
-  home.file.".config/xross/config.toml".source = ./config.toml;
-  home.file.".config/xross/background.jpg".source = ./background.jpg;
   home.file.".config/sherlock/config.toml".text = ''
     [units]
     currency = "cad"
