@@ -768,11 +768,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796247086,
-        "narHash": "sha256-KZNTb8SUXlahBbJIY7pw2BDiVpYcCCj1/Vb4uaDRMUI=",
+        "lastModified": 1796275879,
+        "narHash": "sha256-hX39TDzjd8c00RRj0di5GxUOYQyuat0EO5drQX3FzN8=",
         "ref": "main",
-        "rev": "bd46f229861e119bc30b561e158810c1616a6cd7",
-        "revCount": 23,
+        "rev": "3afd0efe901aca52489ef51e95d2a12df040a45c",
+        "revCount": 24,
         "type": "git",
         "url": "file:///home/mehtabs/Projects/xross"
       },
