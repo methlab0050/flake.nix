@@ -68,6 +68,12 @@
       url = "github:cachix/devenv";
     };
 
+    xross = {
+      # Local checkout: run `nix flake update xross` after committing there.
+      url = "git+file:///home/mehtabs/Projects/xross?ref=main";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     quickshell = {
       # add ?ref=<tag> to track a tag
       url = "git+https://git.outfoxxed.me/outfoxxed/quickshell";

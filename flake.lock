@@ -596,6 +596,7 @@
         "quickshell": "quickshell",
         "sonoma-lockscreen": "sonoma-lockscreen",
         "wsf": "wsf",
+        "xross": "xross",
         "zen-browser": "zen-browser"
       }
     },
@@ -758,6 +759,27 @@
         "owner": "daniel-g-carrasco",
         "repo": "wayland-scroll-factor",
         "type": "github"
+      }
+    },
+    "xross": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796247086,
+        "narHash": "sha256-KZNTb8SUXlahBbJIY7pw2BDiVpYcCCj1/Vb4uaDRMUI=",
+        "ref": "main",
+        "rev": "bd46f229861e119bc30b561e158810c1616a6cd7",
+        "revCount": 23,
+        "type": "git",
+        "url": "file:///home/mehtabs/Projects/xross"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "file:///home/mehtabs/Projects/xross"
       }
     },
     "zen-browser": {
