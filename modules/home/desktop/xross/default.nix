@@ -7,7 +7,8 @@
   home.packages = with pkgs; [
     swaybg
     adwaita-icon-theme
-    adwaita-fonts
+    inter
+    nerd-fonts.caskaydia-mono
     swayidle
     sherlock-launcher
     inputs.quickshell.packages.${system}.default
@@ -39,12 +40,11 @@
     };
   };
 
-  # Default fonts, matching GNOME's (Adwaita has no serif, so that stays DejaVu)
   fonts.fontconfig = {
     enable = true;
     defaultFonts = {
-      sansSerif = ["Adwaita Sans"];
-      monospace = ["Adwaita Mono"];
+      sansSerif = ["Inter"];
+      monospace = ["CaskaydiaMono NFM"];
     };
   };
 
