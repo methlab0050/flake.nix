@@ -25,4 +25,11 @@
     alejandra.enable = true;
     deadnix.enable = true;
   };
+
+  tasks = {
+    "xross:update" = {
+      exec = "nix flake update xross";
+      before = ["devenv:enterShell"];
+    };
+  };
 }
