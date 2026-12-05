@@ -1,3 +1,5 @@
 theme = Banana Blueberry
 command = "fish"
-
+font-family = "CaskaydiaMono Nerd Font"
+font-size = 12
+adjust-cell-width = "-12.5%"
