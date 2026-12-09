@@ -6,10 +6,10 @@
       "flakes"
     ];
 
-    # Tack has its own cache
-    extra-substituters = ["https://cache.manic.systems"];
+    # Prebuilt devenv binaries
+    extra-substituters = ["https://devenv.cachix.org"];
     extra-trusted-public-keys = [
-      "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
+      "devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw="
     ];
   };
 
