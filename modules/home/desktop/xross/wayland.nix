@@ -1,6 +1,7 @@
 {
   pkgs,
   inputs,
+  ...
 }: let
   slurp = pkgs.slurp.overrideAttrs (old: {
     version = let
