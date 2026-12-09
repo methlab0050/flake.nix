@@ -30,13 +30,15 @@
 
     # Google Docs paste acts weird if you don't set this
     "dom.events.testing.asyncClipboard" = true;
+
+    # "media.rdd-process.enabled" = false;
   };
 
   # Declarative Zen Mods from Zen Theme Store across all profiles
   mods = [
     "a6335949-4465-4b71-926c-4a52d34bc9c0" # Better Find Bar
-    "79dde383-4fe7-404a-a8e6-9be440022542" # Tidy Popup
-    "253a3a74-0cc4-47b7-8b82-996a64f030d5" # Floating History
+    # "79dde383-4fe7-404a-a8e6-9be440022542" # Tidy Popup
+    # "253a3a74-0cc4-47b7-8b82-996a64f030d5" # Floating History
   ];
 
   # Declarative Keyboard Shortcuts (schema mapped directly to zen-keyboard-shortcuts.json)
@@ -171,6 +173,11 @@
     }
     {
       path = "GAME";
+    }
+    {
+      path = "Project";
+      search = searchConfig;
+      pins = {};
     }
   ];
 
