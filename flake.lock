@@ -562,6 +562,7 @@
         "quickshell": "quickshell",
         "slurp": "slurp",
         "sonoma-lockscreen": "sonoma-lockscreen",
+        "wl-copyfile": "wl-copyfile",
         "wsf": "wsf",
         "xross": "xross",
         "zen-browser": "zen-browser"
@@ -720,6 +721,26 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "wl-copyfile": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796121770,
+        "narHash": "sha256-TJe2Q0BdkPJogy6hZUq1FcU5cSkH+KRwN1nO1ckXvpw=",
+        "owner": "ckesselh",
+        "repo": "wl-copyfile",
+        "rev": "dd3bdfa7ef4ae3ef57be0c60641cb07ac0de4304",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ckesselh",
+        "repo": "wl-copyfile",
         "type": "github"
       }
     },

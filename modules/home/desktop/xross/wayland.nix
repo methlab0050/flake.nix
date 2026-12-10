@@ -25,6 +25,7 @@ in {
 
     swayidle
     wl-clipboard
+    inputs.wl-copyfile.packages.${system}.default
     grim
     slurp
   ];

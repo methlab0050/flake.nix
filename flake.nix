@@ -87,6 +87,11 @@
       # Mismatched system dependencies will lead to crashes and other issues.
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    wl-copyfile = {
+      url = "github:ckesselh/wl-copyfile";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = {
