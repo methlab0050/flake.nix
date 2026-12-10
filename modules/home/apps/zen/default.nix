@@ -75,7 +75,7 @@
             params = [
               {
                 name = "channel";
-                value = "26.05";
+                value = "26.11";
               }
               {
                 name = "query";
